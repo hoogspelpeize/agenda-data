@@ -1,17 +1,5 @@
 [
  {
-  "sort": "2026-12-22",
-  "datum": "di 22 dec 2026",
-  "tijd": "ca. 22:00 (na de training)",
-  "activiteit": "Kerstborrel"
- },
- {
-  "sort": "2027-01-12",
-  "datum": "di 12 jan 2027",
-  "tijd": "20:30",
-  "activiteit": "Introductiecursus badminton"
- },
- {
   "sort": "2027-01-19",
   "datum": "di 19 jan 2027",
   "tijd": "20:30",
@@ -27,6 +15,12 @@
   "sort": "2027-01-26",
   "datum": "di 26 jan 2027",
   "tijd": "20:30",
+  "activiteit": "Introductiecursus badminton"
+ },
+ {
+  "sort": "2027-02-02",
+  "datum": "di 02 feb 2027",
+  "tijd": "20.30",
   "activiteit": "Introductiecursus badminton"
  },
  {
